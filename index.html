@@ -901,7 +901,7 @@ function moveBot(dt) {
 
 /* ================= Physics ================= */
 function movePlayer(dt) {
-  const maxStep = rink.h * 4.2 * dt; // fast but finite, keeps flicks powerful yet stable
+  const maxStep = rink.h * 5.6 * dt; // fast but finite, keeps flicks powerful yet stable
   const dx = player.targetX - player.x;
   const dy = player.targetY - player.y;
   const len = Math.hypot(dx, dy);
